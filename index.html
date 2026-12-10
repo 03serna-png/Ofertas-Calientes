@@ -95,7 +95,7 @@ window.imgFallback = function (img) {
     <button class="wa" id="btnWa" type="button">WhatsApp</button>
   </div>
 
-  <div class="pill"><i>●</i> 30 ofertas y 5 cupones de hoy · 9 dic 2026</div>
+  <div class="pill"><i>●</i> 30 ofertas y 6 cupones de hoy · 10 dic 2026</div>
 
   <!-- OFERTA DESTACADA -->
   <div class="featured">
@@ -124,7 +124,7 @@ window.imgFallback = function (img) {
 
   <!-- OFERTAS -->
   <h2 class="section-title" id="ofertas">🏷 <span>Ofertas</span> de hoy</h2>
-  <p class="section-sub">Precios vistos hoy 9 dic · confirma el precio en Mercado Libre al pagar.</p>
+  <p class="section-sub">Precios vistos hoy 10 dic · confirma el precio en Mercado Libre al pagar.</p>
 
   <div class="cards" id="gridOfertas">
     <div class="card" data-cat="mercadolibre">
@@ -446,17 +446,6 @@ window.imgFallback = function (img) {
 
   <div class="cards" id="gridCupones">
     <div class="coupon" data-cat="mercadolibre">
-      <h3>15% OFF en tecnología seleccionada</h3>
-      <div class="left">🕐 <span class="tiempo" data-vence="2026-12-09">Vence 9 dic</span></div>
-      <span class="badge">✓ Cupón verificado</span>
-      <p>Tecnología seleccionada: audífonos, gadgets y más.</p>
-      <div class="code">PREVIAEXCLUSIVA</div>
-      <div class="min">Compra mínima: <b>$1,200</b><br>Tope: <b>$600</b></div>
-      <button class="copy" type="button" data-copy-code="PREVIAEXCLUSIVA">Copiar cupón</button>
-      <button class="share" type="button" data-share-coupon="15% OFF en tecnología seleccionada de Mercado Libre — código PREVIAEXCLUSIVA (mín. $1,200, tope $600, vence hoy 9 dic)">↗ Compartir</button>
-    </div>
-
-    <div class="coupon" data-cat="mercadolibre">
       <h3>20% OFF en perfumes</h3>
       <div class="left">🕐 <span class="tiempo" data-vence="2026-12-10">Vence 10 dic</span></div>
       <span class="badge">✓ Cupón verificado</span>
@@ -468,6 +457,17 @@ window.imgFallback = function (img) {
     </div>
 
     <div class="coupon" data-cat="mercadolibre">
+      <h3>15% OFF en belleza</h3>
+      <div class="left">🕐 <span class="tiempo" data-vence="2026-12-10">Vence 10 dic</span></div>
+      <span class="badge">✓ Cupón verificado</span>
+      <p>Belleza y cuidado personal seleccionados.</p>
+      <div class="code">PREVIASHOP</div>
+      <div class="min">Compra mínima: <b>$500</b><br>Tope: <b>$180</b></div>
+      <button class="copy" type="button" data-copy-code="PREVIASHOP">Copiar cupón</button>
+      <button class="share" type="button" data-share-coupon="15% OFF en belleza seleccionada de Mercado Libre — código PREVIASHOP (mín. $500, tope $180, vence 10 dic)">↗ Compartir</button>
+    </div>
+
+    <div class="coupon" data-cat="mercadolibre">
       <h3>13% OFF los más vendidos</h3>
       <div class="left">🕐 <span class="tiempo" data-vence="2026-12-13">Vence 13 dic</span></div>
       <span class="badge">✓ Cupón verificado</span>
@@ -476,6 +476,17 @@ window.imgFallback = function (img) {
       <div class="min">Compra mínima: <b>$500</b><br>Tope: <b>$120</b></div>
       <button class="copy" type="button" data-copy-code="DOBLESELECT">Copiar cupón</button>
       <button class="share" type="button" data-share-coupon="13% OFF en los más vendidos de Mercado Libre — código DOBLESELECT (mín. $500, tope $120, vence 13 dic)">↗ Compartir</button>
+    </div>
+
+    <div class="coupon" data-cat="mercadolibre">
+      <h3>15% OFF en hogar</h3>
+      <div class="left">🕐 <span class="tiempo" data-vence="2026-12-25">Vence 25 dic</span></div>
+      <span class="badge">✓ Cupón verificado</span>
+      <p>Productos de hogar seleccionados.</p>
+      <div class="code">NAVIDADMELI</div>
+      <div class="min">Compra mínima: <b>$700</b><br>Tope: <b>$500</b></div>
+      <button class="copy" type="button" data-copy-code="NAVIDADMELI">Copiar cupón</button>
+      <button class="share" type="button" data-share-coupon="15% OFF en hogar seleccionado de Mercado Libre — código NAVIDADMELI (mín. $700, tope $500, vence 25 dic)">↗ Compartir</button>
     </div>
 
     <div class="coupon" data-cat="mercadolibre">
@@ -504,7 +515,7 @@ window.imgFallback = function (img) {
 
   <p class="foot">
     <b>Enlace de afiliado:</b> si compras desde este enlace, la página puede ganar una comisión, sin costo extra para ti.<br>
-    Precios vistos hoy 9 dic 2026 · confirma el precio en Mercado Libre al pagar.<br>
+    Precios vistos hoy 10 dic 2026 · confirma el precio en Mercado Libre al pagar.<br>
     Ofertas Calientes Mercado Libre · Las mejores ofertas, verificadas antes de publicar.
   </p>
 </div>
@@ -656,7 +667,7 @@ document.querySelectorAll('#filtros button').forEach(function (btn) {
 
 /* Tiempo restante de los cupones, calculado desde hoy */
 (function () {
-  var hoy = new Date(2026, 11, 9); /* 9 dic 2026 */
+  var hoy = new Date(2026, 11, 10); /* 10 dic 2026 */
   document.querySelectorAll('.tiempo').forEach(function (el) {
     var partes = el.dataset.vence.split('-');
     var vence = new Date(+partes[0], +partes[1] - 1, +partes[2]);
